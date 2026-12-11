@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://src/player.gd" id="1_player"]
+[ext_resource type="Texture2D" path="res://assets/characters/player.png" id="2_playertex"]
+[ext_resource type="Texture2D" path="res://assets/effects/muzzle_flash.png" id="3_muzzle"]
+[ext_resource type="Texture2D" path="res://assets/effects/shield_ring.png" id="4_ring"]
+
+[node name="Player" type="Node2D"]
+script = ExtResource("1_player")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_playertex")
+
+[node name="ShieldRing" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(0.6, 0.85, 1, 0.65)
+scale = Vector2(2.4, 2.4)
+texture = ExtResource("4_ring")
+
+[node name="Muzzle" type="Node2D" parent="."]
+position = Vector2(0, -20)
+
+[node name="MuzzleFlash" type="Sprite2D" parent="Muzzle"]
+visible = false
+texture = ExtResource("3_muzzle")

@@ -1,0 +1,9 @@
+{
+  "file": "elite.png",
+  "source": "kenney.nl Top-down Shooter",
+  "license": "CC0",
+  "url": "https://kenney.nl/assets/top-down-shooter",
+  "note": "精英：褐衣枪手 Man Brown",
+  "processed": "crop -> rotate to face up -> resize",
+  "date": "2026-12-10"
+}

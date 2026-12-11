@@ -1,0 +1,9 @@
+{
+  "file": "muzzle_flash.png",
+  "source": "procedural",
+  "generator": "scripts/gen_assets.py",
+  "note": "程序化生成，未使用外部素材管线（tripo3D/seedream/seedance）",
+  "prompt": "枪口焰：放射星形闪光",
+  "style": "top-down cartoon dungeon, neon accents",
+  "date": "2026-12-10"
+}

@@ -1,0 +1,9 @@
+{
+  "file": "explosion.png",
+  "source": "procedural",
+  "generator": "scripts/gen_assets.py",
+  "note": "程序化生成，未使用外部素材管线（tripo3D/seedream/seedance）",
+  "prompt": "爆炸：放射星形 + 亮心",
+  "style": "top-down cartoon dungeon, neon accents",
+  "date": "2026-12-10"
+}

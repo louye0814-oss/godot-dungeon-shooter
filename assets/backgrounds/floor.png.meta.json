@@ -1,0 +1,9 @@
+{
+  "file": "floor.png",
+  "source": "procedural",
+  "generator": "scripts/gen_assets.py",
+  "note": "程序化生成，未使用外部素材管线（tripo3D/seedream/seedance）",
+  "prompt": "地牢地面：暗色石板砖 + 砖缝 + 裂纹 + 污渍 + 暗角",
+  "style": "top-down cartoon dungeon, neon accents",
+  "date": "2026-12-10"
+}

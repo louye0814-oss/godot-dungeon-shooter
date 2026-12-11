@@ -1,0 +1,9 @@
+{
+  "file": "NotoSansSC-Regular.ttf",
+  "source": "Noto Sans SC (系统自带可变字体)",
+  "license": "SIL Open Font License 1.1",
+  "url": "https://github.com/notofonts/noto-cjk",
+  "note": "子集化：仅含游戏字符 + ASCII；wght 实例化为 Regular(400)",
+  "chars": 241,
+  "date": "2026-12-10"
+}

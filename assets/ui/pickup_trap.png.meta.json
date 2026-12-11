@@ -1,0 +1,9 @@
+{
+  "file": "pickup_trap.png",
+  "source": "procedural",
+  "generator": "scripts/gen_assets.py",
+  "note": "程序化生成，未使用外部素材管线（tripo3D/seedream/seedance）",
+  "prompt": "陷阱：尖刺图标",
+  "style": "top-down cartoon dungeon, neon accents",
+  "date": "2026-12-10"
+}

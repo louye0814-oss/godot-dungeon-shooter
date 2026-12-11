@@ -1,0 +1,9 @@
+{
+  "file": "crate.png",
+  "source": "procedural",
+  "generator": "scripts/gen_assets.py",
+  "note": "程序化生成，未使用外部素材管线（tripo3D/seedream/seedance）",
+  "prompt": "障碍物：木箱 + 十字加固条",
+  "style": "top-down cartoon dungeon, neon accents",
+  "date": "2026-12-10"
+}
